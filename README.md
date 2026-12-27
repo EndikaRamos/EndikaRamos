@@ -6,7 +6,7 @@
 
 ## About me
 
-I'm Endika, web developer. My GitHub isn't here to show off or look pretty, it's my test bench where I mess around with whatever pops into my head.
+I'm Endika, web developer. I use GitHub to mess around with whatever pops into my head, so don't expect it to look pretty.
 
 Although sometimes I create useful things. Useful for me, at least, because I hate repeating the same code across projects and setting it all up again every time.
 

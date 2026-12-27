@@ -10,7 +10,7 @@ I'm Endika, web developer. I use GitHub to mess around with whatever pops into m
 
 Although sometimes I create useful things. Useful for me, at least, because I hate repeating the same code across projects and setting it all up again every time.
 
-Debian lover till I die (and no, Linux Mint is not Debian. Yes, I know about LMDE). If it can be compiled and installed on the system, I'm not stuffing it into a Docker container.
+Debian lover till I die (and no, Linux Mint is not Debian. Yes, I know about LMDE). If it can be compiled and installed on the system, I'm not stuffing it into a Docker container. Maybe it's because I never liked the "it works on my machine" approach, so let's ship the whole machine.
 
 ## What I use
 
